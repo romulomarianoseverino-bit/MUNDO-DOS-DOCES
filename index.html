@@ -997,7 +997,8 @@
       </div>
       <div class="shop-item">
         <div class="shop-icon">➕</div>
-        <div class="shop-info"><h4>+5 Movimentos</h4><p>Adiciona jogadas na partida</p></div>        <button class="btn btn-gold" onclick="buyItem('moves', 70)">🪙 70</button>
+        <div class="shop-info"><h4>+5 Movimentos</h4><p>Adiciona jogadas na partida</p></div>
+        <button class="btn btn-gold" onclick="buyItem('moves', 70)">🪙 70</button>
       </div>
     </div>
     <div class="card" style="text-align:center;">
@@ -1996,7 +1997,8 @@ function spawnParticles(r, c, color = '#ffd166', count = 12) {
   const frame = document.getElementById('board-frame');
   if (!frame || !game) return;
   const cellW = frame.clientWidth / game.size;
-  const cx = (c + 0.5) * cellW;  const cy = (r + 0.5) * cellW;
+  const cx = (c + 0.5) * cellW;
+  const cy = (r + 0.5) * cellW;
   FXCanvas.spawn(cx, cy, color, count);
 }
 
